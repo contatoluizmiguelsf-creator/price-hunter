@@ -1,12 +1,11 @@
-
 [build-system]
 requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "price-hunter"
-version = "0.1.0"
-description = "Monitoramento inteligente de preços."
+version = "0.2.0"
+description = "Monitoramento modular de preços via CLI e SQLite."
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
